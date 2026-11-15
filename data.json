@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-09T00:14:21Z",
+  "generated": "2026-11-15T11:30:31Z",
   "partial": false,
-  "total_prs": 2226,
+  "total_prs": 2243,
   "repos": {
     "core": {
       "private": true,
@@ -19,17 +19,17 @@
     },
     "colonies": {
       "private": false,
-      "commits": 1291,
-      "date": "2026-10-21T13:08:44Z",
-      "prs": 1279,
-      "oid": "9abb8567da463f749147b00d1e1ce17e5ab07a66"
+      "commits": 1296,
+      "date": "2026-11-15T07:05:10Z",
+      "prs": 1284,
+      "oid": "df7c5bef815a4f3a0d5ad425c159c335a6d96e06"
     },
     "mie": {
       "private": false,
-      "commits": 109,
-      "date": "2026-11-08T18:47:49Z",
-      "prs": 107,
-      "oid": "13178812a94f6d15e659243f4d3088bd95bb5202"
+      "commits": 120,
+      "date": "2026-11-14T18:27:17Z",
+      "prs": 118,
+      "oid": "7fed2ca6892be4644dee36c391a73ad6f30596d9"
     },
     "flat": {
       "private": false,
@@ -54,9 +54,9 @@
     },
     "scam": {
       "private": true,
-      "commits": 22,
-      "date": "2026-11-08T14:41:15Z",
-      "prs": 20,
+      "commits": 23,
+      "date": "2026-11-09T07:22:32Z",
+      "prs": 21,
       "oid": null
     },
     "mandate": {
@@ -68,9 +68,9 @@
     },
     "df": {
       "private": false,
-      "commits": 447,
-      "date": "2026-10-21T13:08:44Z",
-      "oid": "9abb8567da463f749147b00d1e1ce17e5ab07a66"
+      "commits": 452,
+      "date": "2026-11-15T07:05:10Z",
+      "oid": "df7c5bef815a4f3a0d5ad425c159c335a6d96e06"
     }
   }
 }
