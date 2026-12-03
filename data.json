@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-01T21:58:06Z",
+  "generated": "2026-12-03T22:56:38Z",
   "partial": false,
-  "total_prs": 2255,
+  "total_prs": 2365,
   "repos": {
+    "boneli": {
+      "private": false,
+      "commits": 112,
+      "date": "2026-12-03T21:34:50Z",
+      "prs": 110,
+      "oid": "7e32e176b95dd44056012a127e92b15700bb16db"
+    },
     "core": {
       "private": true,
       "commits": 1343,

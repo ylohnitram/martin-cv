@@ -168,7 +168,7 @@
       .top-grid, .detail { grid-template-columns: minmax(0, 1fr); }
       .meta { border-right: 0; border-bottom: 1px solid var(--line); }
       .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .blk { width: 220px; }
+      .blk { width: 232px; }
       h1 { font-size: 38px; }
       .top-bar { position: static; }
       .net { display: none; }
@@ -258,7 +258,7 @@
     <section class="stats" aria-label="Network stats">
       <div><span class="label">Merged PRs, all repos</span><span class="stat-big" data-stat="total.prs">2,226</span></div>
       <div><span class="label">Agentis runtime</span><span class="stat-big">214k <span class="stat-sub">LOC Rust</span></span></div>
-      <div><span class="label">Active projects</span><span class="stat-big or">3</span></div>
+      <div><span class="label">Active projects</span><span class="stat-big or">4</span></div>
       <div><span class="label">Latest commit</span><span class="mono" style="font-weight:600;font-size:17px;padding-top:6px" data-stat="latest">mie@1317881</span></div>
     </section>
 
@@ -275,6 +275,14 @@
       </div>
       <div class="strip-wrap">
         <ol class="chain" tabindex="0" aria-label="Project blocks">
+        <li class="chain-item" data-search="boneli rust · namespaces · seccomp · landlock · apache 2.0 agent-driven debugging. it reproduces a bug in a replica of your application, finds the root cause with verified citations and opens the fix as a pull request. in development">
+          <a class="blk" href="#boneli">
+            <span class="blk-top"><span><span data-stat="boneli.commits">112</span> commits</span><span class="s-run">IN DEVELOPMENT</span></span>
+            <span class="blk-name">Boneli</span>
+            <span class="blk-hash"><span data-stat="boneli.hash">7e32e17</span></span>
+            <span class="blk-date"><span data-stat="boneli.date">2026-12-03</span></span>
+          </a>
+        </li>
         <li class="chain-item" data-search="dark-factory agentis .ag · foundry · halmos · evm · solana a federation of audit agents that hunts smart contract bugs on immunefi bug bounties and in sherlock and cantina contests. critical, dup">
           <a class="blk blk-active" href="#dark-factory">
             <span class="blk-top"><span><span data-stat="df.commits">447</span> commits</span><span class="s-run">ACTIVE</span></span>
@@ -362,6 +370,29 @@
 
     <section class="details" aria-labelledby="details-h">
       <h2 class="sec" id="details-h">Project details</h2>
+      <article id="boneli" class="detail" data-search="boneli rust · namespaces · seccomp · landlock · apache 2.0 agent-driven debugging. it reproduces a bug in a replica of your application, finds the root cause with verified citations and opens the fix as a pull request. in development">
+        <div class="meta">
+          <h3>Boneli</h3>
+          <span class="pill s-run">IN DEVELOPMENT</span>
+          <dl>
+            <dt>commits</dt><dd><span data-stat="boneli.commits">112</span></dd>
+            <dt>last commit</dt><dd class="cy"><span data-stat="boneli.hash">7e32e17</span></dd>
+            <dt>updated</dt><dd><span data-stat="boneli.date">2026-12-03</span></dd>
+            <dt>key figure</dt><dd class="or"><span data-stat="boneli.prs">110</span> PRs</dd>
+          </dl>
+          <span class="stack">Rust · namespaces · seccomp · Landlock · Apache 2.0</span>
+          <a href="https://github.com/Replikanti/boneli">Replikanti/boneli</a>
+        </div>
+        <div class="body">
+          <p class="lead">Agent-driven debugging. It reproduces a bug in a replica of your application, finds the root cause with verified citations and opens the fix as a pull request.</p>
+          <ol class="txs">
+              <li><span class="tx">01</span><span>Every gate is deterministic. The reproduction test must fail on the base commit, every citation in the root cause is checked against that commit, and a fix passes only when the test goes from red to green in a clean sandbox.</span></li>
+              <li><span class="tx">02</span><span>Agents work in a sandbox with no network and no secrets. The runtime is Boneli's own, written directly on Linux syscalls with user namespaces, seccomp, Landlock and cgroups instead of Docker or gVisor.</span></li>
+              <li><span class="tx">03</span><span>Rust with a minimal allowlist of dependencies that CI enforces, and no tokio, serde or clap. The HTTP client, the JSON and TOML parsers, OCI image pulls, Sigstore signature checks and the TUF client are written in the repo.</span></li>
+              <li><span class="tx">04</span><span>The runner is open source under Apache 2.0. Built issue by issue through my AI SDLC harness, with 24 crates and 56 architecture decision records so far.</span></li>
+          </ol>
+        </div>
+      </article>
       <article id="dark-factory" class="detail" data-search="dark-factory agentis .ag · foundry · halmos · evm · solana a federation of audit agents that hunts smart contract bugs on immunefi bug bounties and in sherlock and cantina contests. critical, dup">
         <div class="meta">
           <h3>dark-factory</h3>
@@ -608,7 +639,7 @@
     // Live block data. data.json is rebuilt hourly by .github/workflows/pages.yml.
     // The HTML already holds a snapshot, so the page reads fine without this.
     (async () => {
-      const names = {"core": "agentis-core", "agentis": "agentis", "colonies": "agentis-colonies", "mie": "mie", "flat": "flat-cyborg", "bench": "sdlc-bench", "kenny": "kenny", "scam": "interviewscam", "mandate": "agent-mandate-evals"};
+      const names = {"boneli": "boneli", "core": "agentis-core", "agentis": "agentis", "colonies": "agentis-colonies", "mie": "mie", "flat": "flat-cyborg", "bench": "sdlc-bench", "kenny": "kenny", "scam": "interviewscam", "mandate": "agent-mandate-evals"};
       const set = (k, v) => document.querySelectorAll('[data-stat="' + k + '"]').forEach((el) => { el.textContent = v; });
       const fmt = (n) => Number(n).toLocaleString('en-US');
       try {

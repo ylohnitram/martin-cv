@@ -11,6 +11,7 @@ set -euo pipefail
 
 read -r -d '' QUERY <<'GQL' || true
 query {
+  boneli: repository(owner: "Replikanti", name: "boneli") { ...R }
   core: repository(owner: "Replikanti", name: "agentis-core") { ...R }
   agentis: repository(owner: "Replikanti", name: "agentis") { ...R }
   colonies: repository(owner: "Replikanti", name: "agentis-colonies") {
@@ -49,7 +50,7 @@ jq '
           oid: (if .isPrivate then null else $t.oid end) }
     end;
   .data as $d
-  | { core: ($d.core | repo), agentis: ($d.agentis | repo), colonies: ($d.colonies | repo),
+  | { boneli: ($d.boneli | repo), core: ($d.core | repo), agentis: ($d.agentis | repo), colonies: ($d.colonies | repo),
       mie: ($d.mie | repo), flat: ($d.flat | repo), bench: ($d.bench | repo),
       kenny: ($d.kenny | repo), scam: ($d.scam | repo), mandate: ($d.mandate | repo),
       df: ($d.colonies.df.target.history // null
