@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-03T22:56:38Z",
+  "generated": "2026-12-15T23:51:14Z",
   "partial": false,
-  "total_prs": 2365,
+  "total_prs": 2434,
   "repos": {
     "boneli": {
       "private": false,
-      "commits": 112,
-      "date": "2026-12-03T21:34:50Z",
-      "prs": 110,
-      "oid": "7e32e176b95dd44056012a127e92b15700bb16db"
+      "commits": 179,
+      "date": "2026-12-15T20:16:07Z",
+      "prs": 177,
+      "oid": "6e33a577b2ddcaa2fe1b9f4a5bcbd44045c75f3d"
     },
     "core": {
       "private": true,
@@ -33,10 +33,10 @@
     },
     "mie": {
       "private": false,
-      "commits": 128,
-      "date": "2026-11-17T17:32:52Z",
-      "prs": 126,
-      "oid": "6f6f3defcafc2d9e1f60afa97befc905c2279b4f"
+      "commits": 130,
+      "date": "2026-12-12T00:43:44Z",
+      "prs": 128,
+      "oid": "4812bd924e011eac3c65cb8cefc25b751ec286c8"
     },
     "flat": {
       "private": false,
