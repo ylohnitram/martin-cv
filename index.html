@@ -299,6 +299,14 @@
             <span class="blk-date"><span data-stat="scam.date">2026-11-08</span></span>
           </a>
         </li>
+        <li class="chain-item" data-search="grand-rounds agentis .ag · bcftools · pubmed · depmap a federation of agents for rare disease diagnosis and drug repurposing. it got the innovation award at the mva hackathon 2026. sage bionetworks innovation award">
+          <a class="blk" href="#grand-rounds">
+            <span class="blk-top"><span><span data-stat="gr.commits">25</span> commits</span><span class="s-ok">AWARDED</span></span>
+            <span class="blk-name">grand-rounds</span>
+            <span class="blk-hash"><span data-stat="gr.hash">206d5d0</span></span>
+            <span class="blk-date"><span data-stat="gr.date">2026-09-02</span></span>
+          </a>
+        </li>
         <li class="chain-item" data-search="dark-factory agentis .ag · foundry · halmos · evm · solana a federation of audit agents that hunts smart contract bugs on immunefi bug bounties and in sherlock and cantina contests. critical, dup">
           <a class="blk" href="#dark-factory">
             <span class="blk-top"><span><span data-stat="df.commits">447</span> commits</span><span class="s-ok">BUILT</span></span>
@@ -435,6 +443,32 @@
               <li><span class="tx">01</span><span>Records start from artifacts such as domains, app names, file hashes and handles, not from accusations against a company.</span></li>
               <li><span class="tx">02</span><span>Every record carries evidence, moderation and a takedown path.</span></li>
               <li><span class="tx">03</span><span>Built issue by issue through my AI SDLC harness with plan-first PRs and adversarial review.</span></li>
+          </ol>
+        </div>
+      </article>
+      <article id="grand-rounds" class="detail" data-search="grand-rounds agentis .ag · bcftools · pubmed · depmap a federation of agents for rare disease diagnosis and drug repurposing. it got the innovation award at the mva hackathon 2026. sage bionetworks innovation award">
+        <div class="meta">
+          <h3>grand-rounds</h3>
+          <span class="pill s-ok">AWARDED</span>
+          <dl>
+            <dt>commits</dt><dd><span data-stat="gr.commits">25</span></dd>
+            <dt>last commit</dt><dd class="cy"><span data-stat="gr.hash">206d5d0</span></dd>
+            <dt>updated</dt><dd><span data-stat="gr.date">2026-09-02</span></dd>
+            <dt>key figure</dt><dd class="or">Innovation Award</dd>
+          </dl>
+          <span class="stack">Agentis .ag · bcftools · PubMed · DepMap</span>
+          <a href="https://github.com/Replikanti/agentis-colonies/tree/main/grand-rounds">agentis-colonies/grand-rounds</a>
+          <a href="https://huggingface.co/spaces/SageBio/rare-disease-real-kid-mva-hackathon-2026/discussions/37">results from Sage Bionetworks</a>
+          <a href="https://youtu.be/Gyc75SzLL_0">pitch video</a>
+        </div>
+        <div class="body">
+          <p class="lead">A federation of agents for rare disease diagnosis and drug repurposing. It got the Innovation Award at the MVA Hackathon 2026.</p>
+          <ol class="txs">
+              <li><span class="tx">01</span><span>Sage Bionetworks ran the hackathon around one child's de-identified genome. It drew 233 Track 1 and 113 Track 2 submissions.</span></li>
+              <li><span class="tx">02</span><span>Track 1 ranks the variants that could cause the disease. Track 2 looks for existing drugs worth testing.</span></li>
+              <li><span class="tx">03</span><span>The organizers gave it the Innovation Award across both tracks for testing seven drug classes against strict safety criteria and recommending none that failed them.</span></li>
+              <li><span class="tx">04</span><span>All 103 citations in the report are checked against PubMed by a script anyone can run. A re-analysis of public DepMap data disproved one of the report's own claims and the report says so.</span></li>
+              <li><span class="tx">05</span><span>Every candidate is a hypothesis for lab testing. Nothing here is a treatment recommendation.</span></li>
           </ol>
         </div>
       </article>
@@ -655,7 +689,7 @@
           if (r.oid) set(id + '.hash', r.oid.slice(0, 7));
         }
         if (!d.partial && d.total_prs) set('total.prs', fmt(d.total_prs));
-        const pub = Object.entries(repos).filter(([id, r]) => r && r.oid && r.date && id !== 'df');
+        const pub = Object.entries(repos).filter(([id, r]) => r && r.oid && r.date && id !== 'df' && id !== 'gr');
         if (pub.length) {
           pub.sort((a, b) => b[1].date.localeCompare(a[1].date));
           set('latest', names[pub[0][0]] + '@' + pub[0][1].oid.slice(0, 7));

@@ -19,6 +19,9 @@ query {
     df: defaultBranchRef { target { ... on Commit {
       history(path: "dark-factory", first: 1) { totalCount nodes { oid committedDate } }
     } } }
+    gr: defaultBranchRef { target { ... on Commit {
+      history(path: "grand-rounds", first: 1) { totalCount nodes { oid committedDate } }
+    } } }
   }
   mie: repository(owner: "Replikanti", name: "mie") { ...R }
   flat: repository(owner: "Replikanti", name: "flat-cyborg") { ...R }
@@ -49,16 +52,19 @@ jq '
           prs: .pullRequests.totalCount,
           oid: (if .isPrivate then null else $t.oid end) }
     end;
+  # A folder of agentis-colonies shown as a block of its own: the history of that path.
+  def folder:
+    if . == null then null
+    else { private: false, commits: .totalCount,
+           date: .nodes[0].committedDate, oid: .nodes[0].oid } end;
   .data as $d
   | { boneli: ($d.boneli | repo), core: ($d.core | repo), agentis: ($d.agentis | repo), colonies: ($d.colonies | repo),
       mie: ($d.mie | repo), flat: ($d.flat | repo), bench: ($d.bench | repo),
       kenny: ($d.kenny | repo), scam: ($d.scam | repo), mandate: ($d.mandate | repo),
-      df: ($d.colonies.df.target.history // null
-           | if . == null then null
-             else { private: false, commits: .totalCount,
-                    date: .nodes[0].committedDate, oid: .nodes[0].oid } end) } as $r
+      df: ($d.colonies.df.target.history | folder),
+      gr: ($d.colonies.gr.target.history | folder) } as $r
   | { generated: (now | todate),
       partial: ([$r[] | select(. == null)] | length > 0),
-      total_prs: ([$r | to_entries[] | select(.key != "df" and .key != "mandate") | .value.prs // 0] | add),
+      total_prs: ([$r | to_entries[] | select(.key != "df" and .key != "gr" and .key != "mandate") | .value.prs // 0] | add),
       repos: $r }
 ' <<<"$raw"
