@@ -31,7 +31,7 @@
       color: var(--ink);
       font-family: "Open Sans", Carlito, "Liberation Sans", Arial, sans-serif;
       font-size: 9.4pt;
-      line-height: 1.38;
+      line-height: 1.33;
       /* ligatures break keyword extraction in some ATS parsers ("ﬁ" ≠ "fi") */
       font-variant-ligatures: none;
       font-feature-settings: "liga" 0, "clig" 0, "dlig" 0;
@@ -64,8 +64,8 @@
        stream and breaks reading order for stream-based ATS parsers.
        The orange accent is a background instead of a ::after box. */
     h2 {
-      margin: 10px 0 5px;
-      padding-bottom: 5px;
+      margin: 8px 0 4px;
+      padding-bottom: 4px;
       background:
         linear-gradient(var(--orange), var(--orange)) left bottom / 38px 3px no-repeat,
         linear-gradient(var(--sky-line), var(--sky-line)) left bottom / 100% 1px no-repeat;
@@ -79,7 +79,7 @@
     p { margin: 0 0 5px; }
 
     /* Skills: label column + keyword text, rendered in DOM order */
-    .skills { display: grid; grid-template-columns: 34mm 1fr; column-gap: 10px; row-gap: 3px; }
+    .skills { display: grid; grid-template-columns: 26mm 1fr; column-gap: 10px; row-gap: 3px; }
     .skills .label { font-weight: 700; color: var(--sky-deep); }
 
     /* Experience */
@@ -159,6 +159,16 @@
         <li><a href="https://github.com/Replikanti/agentis-colonies/tree/main/dark-factory"><strong>dark-factory</strong></a>, a smart contract audit federation. First Immunefi report rated Critical, closed as a duplicate.</li>
         <li><a href="https://github.com/Replikanti/mie"><strong>MIE</strong></a>, a deterministic BTC market research engine in Rust.</li>
         <li><strong>interviewscam.com</strong> (in development), a registry of fake job-interview scams that target developers.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3><span class="role">Software Engineering Expert</span>, <span class="org">micro1</span></h3>
+        <span class="dates"><span class="where">Project-based, remote</span><span class="sep">|</span>Dec 2026 – Present</span>
+      </div>
+      <ul>
+        <li>Selected from the micro1 Eval Hackathon for paid expert work. Build <strong>reinforcement learning environments</strong> that test AI models on real software engineering work in the terminal.</li>
       </ul>
     </article>
 
