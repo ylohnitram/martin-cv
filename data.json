@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-15T23:51:14Z",
+  "generated": "2027-01-01T11:52:04Z",
   "partial": false,
-  "total_prs": 2434,
+  "total_prs": 2544,
   "repos": {
     "boneli": {
       "private": false,
-      "commits": 179,
-      "date": "2026-12-15T20:16:07Z",
-      "prs": 177,
-      "oid": "6e33a577b2ddcaa2fe1b9f4a5bcbd44045c75f3d"
+      "commits": 274,
+      "date": "2026-12-25T09:00:21Z",
+      "prs": 272,
+      "oid": "70dd71bfda72e66774e21e7ce2659e4f64a9f0ee"
     },
     "core": {
       "private": true,
@@ -19,24 +19,24 @@
     },
     "agentis": {
       "private": false,
-      "commits": 28,
-      "date": "2026-11-07T20:00:22Z",
-      "prs": 19,
-      "oid": "3939f979dcaf424f522d104ac7f8e1206ed8b821"
+      "commits": 29,
+      "date": "2026-12-23T13:58:03Z",
+      "prs": 20,
+      "oid": "40d7fee56a8e5a0222c343e31eead18cd697f2bf"
     },
     "colonies": {
       "private": false,
-      "commits": 1297,
-      "date": "2026-11-15T22:27:19Z",
-      "prs": 1285,
-      "oid": "e020d57ce990967b8538561489a04fea72d06c05"
+      "commits": 1298,
+      "date": "2026-12-22T22:59:21Z",
+      "prs": 1286,
+      "oid": "7651b233f8c085de8742c86d173bb22565acd6c1"
     },
     "mie": {
       "private": false,
-      "commits": 130,
-      "date": "2026-12-12T00:43:44Z",
-      "prs": 128,
-      "oid": "4812bd924e011eac3c65cb8cefc25b751ec286c8"
+      "commits": 137,
+      "date": "2026-12-31T02:33:00Z",
+      "prs": 135,
+      "oid": "87afc6d72f96935c8b9d57dace0444a06a94b46c"
     },
     "flat": {
       "private": false,
@@ -47,10 +47,10 @@
     },
     "bench": {
       "private": false,
-      "commits": 5,
-      "date": "2026-07-06T20:57:10Z",
-      "prs": 0,
-      "oid": "d85c522b772f40050327a7f71a933832aebdaf72"
+      "commits": 6,
+      "date": "2026-12-23T13:57:58Z",
+      "prs": 1,
+      "oid": "8cf58c45fa92e439b7be8b6ea5a7c6c14fb9b651"
     },
     "kenny": {
       "private": false,
@@ -61,9 +61,9 @@
     },
     "scam": {
       "private": true,
-      "commits": 26,
-      "date": "2026-11-24T02:36:40Z",
-      "prs": 24,
+      "commits": 31,
+      "date": "2026-12-23T18:37:53Z",
+      "prs": 29,
       "oid": null
     },
     "mandate": {
